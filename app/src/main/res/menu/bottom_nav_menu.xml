@@ -1,4 +1,0 @@
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:id="@+id/nav_api" android:title="API" android:icon="@drawable/ic_placeholder"/>
-    <item android:id="@+id/nav_prefs" android:title="Notes" android:icon="@drawable/ic_placeholder"/>
-</menu>

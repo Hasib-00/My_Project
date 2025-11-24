@@ -10,7 +10,7 @@ class ProductViewModel : ViewModel() {
 
     init { fetchProducts() }
 
-    private fun fetchProducts() {
+     fun fetchProducts() {
         viewModelScope.launch {
             try {
                 val result = ApiClient.apiService.getProducts()

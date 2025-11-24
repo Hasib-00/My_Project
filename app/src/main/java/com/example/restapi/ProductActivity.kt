@@ -1,5 +1,6 @@
 package com.example.restapi
 
+import android.content.Intent
 import android.os.Bundle
 import android.util.Log
 import androidx.activity.enableEdgeToEdge
@@ -18,6 +19,10 @@ class ProductActivity : AppCompatActivity() {
         binding = ActivityProductBinding.inflate(layoutInflater)
         setContentView(binding.root)
         enableEdgeToEdge()
+
+        binding.refreshBtn.setOnClickListener { productViewModel.fetchProducts() }
+
+
 
         productViewModel = ViewModelProvider(this).get(ProductViewModel::class.java)
 
