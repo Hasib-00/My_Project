@@ -1,5 +1,6 @@
 package com.example.restapi
 import Product
+import android.annotation.SuppressLint
 import android.view.*
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
@@ -20,5 +21,6 @@ class ProductAdapter(private var list: List<Product>) :
         h.b.priceTxt.text = "$${p.price ?: 0.0}"
     }
     override fun getItemCount() = list.size
+    @SuppressLint("NotifyDataSetChanged")
     fun setProducts(newList: List<Product>) { list = newList; notifyDataSetChanged() }
 }
